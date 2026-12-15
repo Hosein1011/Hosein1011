@@ -4,7 +4,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Hosein1011-181717?style=flat-square&logo=github)](https://github.com/Hosein1011)
 [![Email](https://img.shields.io/badge/Email-hosein.ssx%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hosein.ssx@gmail.com)
 
-Computer Engineering student at **Sharif University of Technology (SUT)** (Expected 2028), focused on product analytics, machine learning, information retrieval, and web systems.
+Computer Engineering student at **Sharif University of Technology (SUT)** (Expected 2028), 
 
 ---
 
